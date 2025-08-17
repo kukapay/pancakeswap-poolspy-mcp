@@ -4,6 +4,8 @@ An MCP server that tracks newly created liquidity pools on Pancake Swap, providi
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.10+-yellow.svg)](https://www.python.org/)
+
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/pancakeswap-poolspy-mcp)](https://archestra.ai/mcp-catalog/kukapay__pancakeswap-poolspy-mcp)
 [![smithery badge](https://smithery.ai/badge/@kukapay/pancakeswap-poolspy-mcp)](https://smithery.ai/server/@kukapay/pancakeswap-poolspy-mcp)
 
 ## Features
