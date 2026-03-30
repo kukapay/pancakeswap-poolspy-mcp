@@ -12,6 +12,10 @@ An MCP server that tracks newly created liquidity pools on Pancake Swap, providi
 - **Customizable Queries**: Adjust the time range (in seconds) and the number of pools returned (default: 100).
 - **Detailed Metrics**: Includes pool address, tokens, creation timestamp, block number, transaction count, volume (USD), and total value locked (USD).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-pancakeswap-poolspy-mcp).
+
 ## Prerequisites
 
 - **Python 3.10+**: Ensure Python is installed on your system.
